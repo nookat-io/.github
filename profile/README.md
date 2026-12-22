@@ -1,46 +1,26 @@
 # Nookat
 
-Nookat is a lightweight container management tool that provides all the essential features you need without the bloat. Fast, intuitive, and completely free.
+Nookat is a lightweight container management tool that provides all the essential features you need without the bloat.
+Fast, intuitive, and completely free.
 
-**Get started for free.** [Download](https://github.com/nookat-io/nookat/releases) | [Website](https://nookat-io.github.io)
+[Download](https://github.com/nookat-io/nookat/releases/latest) | [Website](https://nookat.io/) | [Source code](https://github.com/nookat-io/nookat)
 
-## Why Nookat?
+## What it does
 
-💡 **Developer-First Design**
-- Intuitive GUI with advanced container management
-- Built-in volume and image management tools
-- Automatic container orchestration and networking
-- Multi-container application support
-- Volume management with persistent storage
-- **Coming Soon** Image registry integration and management
-- **Coming Soon** Container health monitoring and logging
-- **Coming Soon**: Kubernetes support, Linux VM management, and more advanced features
+- Creates, starts, stops, restarts and removes containers, and keeps Compose projects grouped
+- Shows container logs and opens a terminal in a container
+- Pulls images with live progress, and prunes the unused ones
+- Creates networks, and shows volumes with their sizes
+- Installs and runs Colima on macOS, so you do not need another engine
 
-🆓 **100% Free & Open Source**
-- No licensing fees or subscription costs
-- Community-driven development
-- Transparent codebase
-- Apache-2.0 license
+It runs on macOS, Windows and Linux, and works with any engine that speaks the Docker API.
 
+## Get involved
 
-
-<!-- 
-## Getting Started
-## Documentation & Resources
-
-- 📖 **[Documentation](https://docs.nookat.dev)** - Complete guides and API reference
-- 🚀 **[Quick Start](https://docs.nookat.dev/getting-started)** - Get up and running in minutes
-- 🐛 **[Issue Tracker](https://github.com/nookat/nookat/issues)** - Report bugs and request features
-- 💬 **[Community](https://github.com/nookat/nookat/discussions)** - Join the discussion
-- 📝 **[Contributing](https://github.com/nookat/nookat/blob/main/CONTRIBUTING.md)** - How to contribute to Nookat -->
-
-## Community & Support
-
-- 🌟 **Star us on GitHub** - Show your support
-- 📢 **Spread the word** - Share Nookat with your team
-- 🛠️ **Contribute** - Help improve the project
-- 💡 **Feature Requests** - Suggest new capabilities
+- [Report a bug or request a feature](https://github.com/nookat-io/nookat/issues)
+- [Ask a question](https://github.com/nookat-io/nookat/discussions)
+- [Contribute](https://github.com/nookat-io/nookat#contributing)
 
 ## License
 
-Nookat is completely **free** and released under the [Apache License](LICENSE.txt)
+Nookat is free and open source under the [Apache License 2.0](https://github.com/nookat-io/nookat/blob/main/LICENSE).
